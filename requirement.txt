@@ -4,3 +4,4 @@ sqlalchemy
 pydantic
 mysql
 pymysql
+psycopg2-binary
